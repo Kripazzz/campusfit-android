@@ -1,0 +1,6 @@
+{
+  "name": "CampusFit",
+  "description": "Offline student activity and hydration tracker with daily goal ring and 7-day bar chart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
